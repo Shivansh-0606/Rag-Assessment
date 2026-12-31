@@ -4,7 +4,7 @@ Paste text, ask questions, get answers with inline citations.
 
 Live URL: https://rag-assessment-yot1.onrender.com
 
-Resume: <RESUME_LINK>
+Resume: https://drive.google.com/file/d/1u8puG41j6Wt56hvgPrhcFGE8ZoILmYW-/view?usp=drive_link
 
 ## Architecture
 ```mermaid
