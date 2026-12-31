@@ -2,8 +2,9 @@
 
 Paste text, ask questions, get answers with inline citations.
 
-Live URL: TODO
-Resume: TODO
+Live URL: https://rag-assessment-yot1.onrender.com
+
+Resume: <RESUME_LINK>
 
 ## Architecture
 ```mermaid
@@ -37,5 +38,6 @@ Result: 5/5 passed (4 correct answers with citations, 1 correct refusal). Small 
 - Token counts use cl100k, which only approximates the providers' tokenizers. Costs are rough list prices.
 - No auth or rate limiting; stored data is not expired.
 - Free hosting may cold-start.
+- Free Render instance sleeps when idle; the first load can take about a minute.
 - Next: PDF upload, hybrid search, larger eval set, data expiry.
-- Initial code generated with Claude (AI assistant); I set it up, debugged and tested it.
+- Initial code generated with Claude (AI assistant), README edits with Antigravity; I set it up, debugged and tested it.
